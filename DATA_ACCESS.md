@@ -2,12 +2,11 @@
 
 This release uses the two accompanying archives:
 
-1. `pd_screening_data_v2.zip`, extracted as `pd_screening_data_v2/`.
-2. `pd_screening_models_v2.zip`, extracted as `pd_screening_models_v2/`.
+1. [04_pd_screening_data_v2.zip](https://zenodo.org/records/24648747/files/04_pd_screening_data_v2.zip?download=1), extracted as `pd_screening_data_v2/`.
+2. [05_pd_screening_models_v2.zip](https://zenodo.org/records/24648747/files/05_pd_screening_models_v2.zip?download=1), extracted as `pd_screening_models_v2/`.
 
-Use the same archive version with the v185 code. The new Zenodo record/version
-has not been published by this local preparation. Add its actual DOI and links
-here at deposition; no DOI has been invented or assigned by the code package.
+Use the v2 archives with the v185 code. The data and model weights were published
+on November 29, 2026: https://doi.org/10.5281/zenodo.24648747.
 The earlier version DOI https://doi.org/10.5281/zenodo.24540220 does not identify
 the new measured-PD mixed-training arrays.
 

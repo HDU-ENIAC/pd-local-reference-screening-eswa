@@ -14,9 +14,9 @@ fixed downstream MantisV2 detector retains its simulated-PD-trained checkpoints.
 - This repository: model implementation, training/inference entry points,
   three main checkpoints, initial states, frozen scores, result reproduction,
   tests and lightweight manifests.
-- `pd_screening_data_v2.zip`: prepared training, validation and evaluation
+- `04_pd_screening_data_v2.zip`: prepared training, validation and evaluation
   windows, control datasets, 94 measured PD segments and source/split metadata.
-- `pd_screening_models_v2.zip`: all 33 retained neural checkpoints, including
+- `05_pd_screening_models_v2.zip`: all 33 retained neural checkpoints, including
   baselines, ablations, training-source controls and the fixed MantisV2 backend.
 
 The two archives are distributed separately from GitHub. Extract the downloaded
@@ -39,7 +39,8 @@ workspace/
 
 The manuscript repository URL is
 https://github.com/HDU-ENIAC/pd-local-reference-screening-eswa.
-The new archive DOI is added to `DATA_ACCESS.md` when the archive is deposited.
+Data and model weights are published at https://doi.org/10.5281/zenodo.24648747.
+Direct archive downloads are listed in [DATA_ACCESS.md](DATA_ACCESS.md).
 The earlier dataset DOI `10.5281/zenodo.24540220` identifies the simulation-based
 v1 archive, not these updated mixed-training inputs.
 

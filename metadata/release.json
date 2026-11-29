@@ -28,6 +28,10 @@
     "CoMaST",
     "historical papers"
   ],
-  "release_state": "public code snapshot; updated data/model archive links pending deposition",
+  "release_state": "public code snapshot; v2 data and model archives published on Zenodo",
+  "zenodo_doi": "10.5281/zenodo.24648747",
+  "zenodo_record": "https://zenodo.org/records/24648747",
+  "data_archive_url": "https://zenodo.org/records/24648747/files/04_pd_screening_data_v2.zip?download=1",
+  "model_archive_url": "https://zenodo.org/records/24648747/files/05_pd_screening_models_v2.zip?download=1",
   "raw_recording_regeneration": "prepared-input release; raw-to-all-input regeneration is not bundled"
 }
