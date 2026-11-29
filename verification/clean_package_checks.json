@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "clean_unpack_unit_tests": true,
+  "clean_unpack_result_reproduction": true,
+  "paper_numeric_cells": 75,
+  "complete_retraining_performed": false,
+  "baseline_score_replays": "sampled numerical checks; see model_portability.json",
+  "raw_to_all_inputs_regeneration_included": false
+}

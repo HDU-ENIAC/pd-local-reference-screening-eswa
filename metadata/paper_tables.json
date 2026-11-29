@@ -1,0 +1,433 @@
+[
+  {
+    "file": "main_primary.csv",
+    "select": {
+      "method": "quant",
+      "condition": "nominal"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "3.94",
+      "63.05",
+      "79.56"
+    ]
+  },
+  {
+    "file": "main_primary.csv",
+    "select": {
+      "method": "quant",
+      "condition": "nuisance_shift"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "4.54",
+      "57.71",
+      "76.59"
+    ]
+  },
+  {
+    "file": "main_primary.csv",
+    "select": {
+      "method": "modern",
+      "condition": "nominal"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "3.27",
+      "71.35",
+      "84.04"
+    ]
+  },
+  {
+    "file": "main_primary.csv",
+    "select": {
+      "method": "modern",
+      "condition": "nuisance_shift"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "3.52",
+      "63.22",
+      "79.85"
+    ]
+  },
+  {
+    "file": "main_primary.csv",
+    "select": {
+      "method": "bilstm",
+      "condition": "nominal"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "4.23",
+      "34.51",
+      "65.14"
+    ]
+  },
+  {
+    "file": "main_primary.csv",
+    "select": {
+      "method": "bilstm",
+      "condition": "nuisance_shift"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "4.51",
+      "33.76",
+      "64.62"
+    ]
+  },
+  {
+    "file": "main_primary.csv",
+    "select": {
+      "method": "pd_cnn",
+      "condition": "nominal"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "3.91",
+      "96.09",
+      "96.09"
+    ]
+  },
+  {
+    "file": "main_primary.csv",
+    "select": {
+      "method": "pd_cnn",
+      "condition": "nuisance_shift"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "4.85",
+      "82.32",
+      "88.74"
+    ]
+  },
+  {
+    "file": "main_primary.csv",
+    "select": {
+      "method": "mantis_query",
+      "condition": "nominal"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "4.05",
+      "79.65",
+      "87.80"
+    ]
+  },
+  {
+    "file": "main_primary.csv",
+    "select": {
+      "method": "mantis_query",
+      "condition": "nuisance_shift"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "5.14",
+      "41.93",
+      "68.39"
+    ]
+  },
+  {
+    "file": "main_primary.csv",
+    "select": {
+      "method": "proposed",
+      "condition": "nominal"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "4.44",
+      "93.62",
+      "94.59"
+    ]
+  },
+  {
+    "file": "main_primary.csv",
+    "select": {
+      "method": "proposed",
+      "condition": "nuisance_shift"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "4.49",
+      "91.63",
+      "93.57"
+    ]
+  },
+  {
+    "file": "training_source_primary.csv",
+    "select": {
+      "condition": "nuisance_shift",
+      "method": "synthetic"
+    },
+    "metrics": [
+      "retention",
+      "fpr",
+      "ba"
+    ],
+    "values": [
+      "86.69",
+      "4.09",
+      "91.30"
+    ]
+  },
+  {
+    "file": "training_source_primary.csv",
+    "select": {
+      "condition": "nuisance_shift",
+      "method": "proposed"
+    },
+    "metrics": [
+      "retention",
+      "fpr",
+      "ba"
+    ],
+    "values": [
+      "91.63",
+      "4.49",
+      "93.57"
+    ]
+  },
+  {
+    "file": "training_source_primary.csv",
+    "select": {
+      "condition": "nuisance_shift",
+      "method": "measured"
+    },
+    "metrics": [
+      "retention",
+      "fpr",
+      "ba"
+    ],
+    "values": [
+      "90.43",
+      "4.70",
+      "92.86"
+    ]
+  },
+  {
+    "file": "ablation_primary.csv",
+    "select": {
+      "condition": "nuisance_shift",
+      "method": "candidate"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "6.67",
+      "77.57",
+      "85.45"
+    ]
+  },
+  {
+    "file": "ablation_primary.csv",
+    "select": {
+      "condition": "nuisance_shift",
+      "method": "mean"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "5.81",
+      "90.46",
+      "92.33"
+    ]
+  },
+  {
+    "file": "ablation_primary.csv",
+    "select": {
+      "condition": "nuisance_shift",
+      "method": "global"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "6.69",
+      "88.41",
+      "90.86"
+    ]
+  },
+  {
+    "file": "ablation_primary.csv",
+    "select": {
+      "condition": "nuisance_shift",
+      "method": "proposed"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "5.94",
+      "92.38",
+      "93.22"
+    ]
+  },
+  {
+    "file": "downstream_primary.csv",
+    "select": {
+      "condition": "nuisance_shift",
+      "strategy": "original",
+      "backend": "pd_cnn"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "5.81",
+      "86.20",
+      "90.19"
+    ]
+  },
+  {
+    "file": "downstream_primary.csv",
+    "select": {
+      "condition": "nuisance_shift",
+      "strategy": "raised",
+      "backend": "pd_cnn"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "1.74",
+      "73.86",
+      "86.06"
+    ]
+  },
+  {
+    "file": "downstream_primary.csv",
+    "select": {
+      "condition": "nuisance_shift",
+      "strategy": "cascade",
+      "backend": "pd_cnn"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "1.17",
+      "82.45",
+      "90.64"
+    ]
+  },
+  {
+    "file": "downstream_primary.csv",
+    "select": {
+      "condition": "nuisance_shift",
+      "strategy": "original",
+      "backend": "legacy_mantis"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "5.29",
+      "68.82",
+      "81.76"
+    ]
+  },
+  {
+    "file": "downstream_primary.csv",
+    "select": {
+      "condition": "nuisance_shift",
+      "strategy": "raised",
+      "backend": "legacy_mantis"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "1.03",
+      "52.67",
+      "75.82"
+    ]
+  },
+  {
+    "file": "downstream_primary.csv",
+    "select": {
+      "condition": "nuisance_shift",
+      "strategy": "cascade",
+      "backend": "legacy_mantis"
+    },
+    "metrics": [
+      "fpr",
+      "retention",
+      "ba"
+    ],
+    "values": [
+      "0.31",
+      "66.18",
+      "82.93"
+    ]
+  }
+]

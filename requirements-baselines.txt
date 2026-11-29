@@ -1,0 +1,8 @@
+-r requirements.txt
+torch==2.3.1
+timm==1.0.20
+torchvision==0.18.1
+mantis-tsfm==1.1.0
+einops>=0.7,<1
+safetensors>=0.4,<1
+scikit-learn>=1.4,<2

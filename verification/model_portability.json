@@ -1,0 +1,214 @@
+{
+  "state_loads": [
+    {
+      "method": "proposed",
+      "seed": 611013,
+      "status": "PASS"
+    },
+    {
+      "method": "proposed",
+      "seed": 611014,
+      "status": "PASS"
+    },
+    {
+      "method": "proposed",
+      "seed": 611015,
+      "status": "PASS"
+    },
+    {
+      "method": "synthetic",
+      "seed": 611013,
+      "status": "PASS"
+    },
+    {
+      "method": "synthetic",
+      "seed": 611014,
+      "status": "PASS"
+    },
+    {
+      "method": "synthetic",
+      "seed": 611015,
+      "status": "PASS"
+    },
+    {
+      "method": "measured",
+      "seed": 611013,
+      "status": "PASS"
+    },
+    {
+      "method": "measured",
+      "seed": 611014,
+      "status": "PASS"
+    },
+    {
+      "method": "measured",
+      "seed": 611015,
+      "status": "PASS"
+    },
+    {
+      "method": "candidate",
+      "seed": 611013,
+      "status": "PASS"
+    },
+    {
+      "method": "candidate",
+      "seed": 611014,
+      "status": "PASS"
+    },
+    {
+      "method": "candidate",
+      "seed": 611015,
+      "status": "PASS"
+    },
+    {
+      "method": "mean",
+      "seed": 611013,
+      "status": "PASS"
+    },
+    {
+      "method": "mean",
+      "seed": 611014,
+      "status": "PASS"
+    },
+    {
+      "method": "mean",
+      "seed": 611015,
+      "status": "PASS"
+    },
+    {
+      "method": "global",
+      "seed": 611013,
+      "status": "PASS"
+    },
+    {
+      "method": "global",
+      "seed": 611014,
+      "status": "PASS"
+    },
+    {
+      "method": "global",
+      "seed": 611015,
+      "status": "PASS"
+    },
+    {
+      "method": "pd_cnn",
+      "seed": 611013,
+      "status": "PASS"
+    },
+    {
+      "method": "bilstm",
+      "seed": 611013,
+      "status": "PASS"
+    },
+    {
+      "method": "modern",
+      "seed": 611013,
+      "status": "PASS"
+    },
+    {
+      "method": "mantis_query",
+      "seed": 611013,
+      "status": "PASS"
+    },
+    {
+      "method": "legacy_mantis",
+      "seed": 611013,
+      "status": "PASS"
+    },
+    {
+      "method": "pd_cnn",
+      "seed": 611014,
+      "status": "PASS"
+    },
+    {
+      "method": "bilstm",
+      "seed": 611014,
+      "status": "PASS"
+    },
+    {
+      "method": "modern",
+      "seed": 611014,
+      "status": "PASS"
+    },
+    {
+      "method": "mantis_query",
+      "seed": 611014,
+      "status": "PASS"
+    },
+    {
+      "method": "legacy_mantis",
+      "seed": 611014,
+      "status": "PASS"
+    },
+    {
+      "method": "pd_cnn",
+      "seed": 611015,
+      "status": "PASS"
+    },
+    {
+      "method": "bilstm",
+      "seed": 611015,
+      "status": "PASS"
+    },
+    {
+      "method": "modern",
+      "seed": 611015,
+      "status": "PASS"
+    },
+    {
+      "method": "mantis_query",
+      "seed": 611015,
+      "status": "PASS"
+    },
+    {
+      "method": "legacy_mantis",
+      "seed": 611015,
+      "status": "PASS"
+    }
+  ],
+  "sampled_score_replays": [
+    {
+      "method": "pd_cnn",
+      "windows": 12,
+      "tag": "nuisance_shift_513",
+      "device": "cpu",
+      "max_absolute_score_difference": 0.0001544952392578125,
+      "status": "PASS"
+    },
+    {
+      "method": "bilstm",
+      "windows": 12,
+      "tag": "nuisance_shift_513",
+      "device": "cpu",
+      "max_absolute_score_difference": 2.384185791015625e-07,
+      "status": "PASS"
+    },
+    {
+      "method": "modern",
+      "windows": 12,
+      "tag": "nuisance_shift_513",
+      "device": "cpu",
+      "max_absolute_score_difference": 6.973743438720703e-06,
+      "status": "PASS"
+    },
+    {
+      "method": "mantis_query",
+      "windows": 12,
+      "tag": "nuisance_shift_513",
+      "device": "cpu",
+      "max_absolute_score_difference": 1.3828277587890625e-05,
+      "status": "PASS"
+    },
+    {
+      "method": "legacy_mantis",
+      "windows": 12,
+      "tag": "nuisance_shift_347",
+      "device": "cpu",
+      "max_absolute_score_difference": 1.9073486328125e-05,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS",
+  "new_training": false,
+  "complete_baseline_rescoring": false
+}

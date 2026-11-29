@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "manuscript_version": 185,
+  "checked_archived_rows": {
+    "main_primary.csv": 12,
+    "training_source_primary.csv": 6,
+    "ablation_primary.csv": 8,
+    "reference_replacement_summary.csv": 16,
+    "reference_timing_summary.csv": 14,
+    "reference_timing_intervals.csv": 14,
+    "calibration_scan_summary.csv": 3456,
+    "cnn_downstream": 12,
+    "mantis_downstream": 12
+  },
+  "manuscript_numeric_cells": 75,
+  "paired_intervals_checked": 40,
+  "downstream_paired_intervals_checked": 8,
+  "new_training": false,
+  "new_inference": false
+}

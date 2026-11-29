@@ -1,0 +1,33 @@
+{
+  "manuscript_version": 185,
+  "release_version": "2.0",
+  "seeds": [
+    611013,
+    611014,
+    611015
+  ],
+  "measured_fraction_of_positive_training_windows": 0.75,
+  "normal_calibration_windows": 128,
+  "alpha": 0.05,
+  "scoring_references": 8,
+  "sampling_rate_hz": 40000000,
+  "retained_baselines": [
+    "quant",
+    "modern",
+    "bilstm",
+    "pd_cnn",
+    "mantis_query"
+  ],
+  "downstream_backends": [
+    "pd_cnn_mixed75",
+    "legacy_mantis_simulated"
+  ],
+  "excluded": [
+    "ratio search",
+    "backend fine-tuning exploration",
+    "CoMaST",
+    "historical papers"
+  ],
+  "release_state": "public code snapshot; updated data/model archive links pending deposition",
+  "raw_recording_regeneration": "prepared-input release; raw-to-all-input regeneration is not bundled"
+}

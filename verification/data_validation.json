@@ -1,0 +1,45 @@
+{
+  "measured_PD_segments": [
+    37,
+    19,
+    38
+  ],
+  "training": [
+    {
+      "split": "train",
+      "windows": 13824,
+      "normal": 6912,
+      "measured_PD": 5184,
+      "simulated_PD": 1728,
+      "background_recordings": 36
+    },
+    {
+      "split": "validation",
+      "windows": 4608,
+      "normal": 2304,
+      "measured_PD": 1728,
+      "simulated_PD": 576,
+      "background_recordings": 12
+    }
+  ],
+  "evaluation": [
+    {
+      "split": "main",
+      "background_recordings": 16,
+      "contexts": 32,
+      "windows": 2048,
+      "held_out_PD_segments": 38
+    },
+    {
+      "split": "design",
+      "background_recordings": 16,
+      "contexts": 32,
+      "windows": 2048,
+      "held_out_PD_segments": 38
+    }
+  ],
+  "status": "PASS",
+  "all_background_groups_disjoint": true,
+  "exact_75_percent_masks": true,
+  "maximum_paired_energy_error_db": 5.576362919242024e-06
+}

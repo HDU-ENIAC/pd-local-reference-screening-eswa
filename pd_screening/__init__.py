@@ -1,4 +1,4 @@
-"""Local-reference PD candidate screening, manuscript v142."""
+"""Local-reference PD candidate screening, manuscript v185."""
 
 from .model import LocalReferenceNet, LogPowerSTFT, normalize_reference
 from .calibration import threshold

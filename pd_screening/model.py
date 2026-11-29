@@ -10,7 +10,7 @@ def normalize_reference(x, refs):
     """Scale queries and references using only reference edge samples.
 
     x: (N,512); refs: (K,512). No subtraction of the waveform mean.
-    The historical helper called this RMS; it actually used population STD.
+    The scale is the population standard deviation of reference edge samples.
     """
     x, refs = np.asarray(x), np.asarray(refs)
     if x.ndim != 2 or refs.ndim != 2 or x.shape[1] != 512 or refs.shape[1] != 512:

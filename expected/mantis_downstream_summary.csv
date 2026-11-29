@@ -1,0 +1,13 @@
+scenario,backend,strategy,condition,energy_db,N,alpha,retention,fpr,ba
+legacy_simulated_frozen,mantis_query,backend_original,nominal,0,128,0.05,0.6643880208333334,0.0626627604166666,0.8008626302083334
+legacy_simulated_frozen,mantis_query,backend_original,nominal,5,128,0.05,0.8199869791666666,0.0626627604166666,0.878662109375
+legacy_simulated_frozen,mantis_query,backend_original,nuisance_shift,0,128,0.05,0.4495442708333333,0.0528971354166666,0.6983235677083334
+legacy_simulated_frozen,mantis_query,backend_original,nuisance_shift,5,128,0.05,0.6881510416666666,0.0528971354166666,0.817626953125
+legacy_simulated_frozen,mantis_query,backend_raised,nominal,0,128,0.05,0.5611979166666666,0.01708984375,0.7720540364583334
+legacy_simulated_frozen,mantis_query,backend_raised,nominal,5,128,0.05,0.7604166666666666,0.01708984375,0.8716634114583334
+legacy_simulated_frozen,mantis_query,backend_raised,nuisance_shift,0,128,0.05,0.3069661458333333,0.01025390625,0.6483561197916666
+legacy_simulated_frozen,mantis_query,backend_raised,nuisance_shift,5,128,0.05,0.5266927083333334,0.01025390625,0.7582194010416666
+legacy_simulated_frozen,mantis_query,cascade,nominal,0,128,0.05,0.619140625,0.0050455729166666,0.8070475260416666
+legacy_simulated_frozen,mantis_query,cascade,nominal,5,128,0.05,0.7981770833333334,0.0050455729166666,0.8965657552083334
+legacy_simulated_frozen,mantis_query,cascade,nuisance_shift,0,128,0.05,0.4098307291666667,0.0030924479166666,0.703369140625
+legacy_simulated_frozen,mantis_query,cascade,nuisance_shift,5,128,0.05,0.6617838541666666,0.0030924479166666,0.829345703125

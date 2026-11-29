@@ -1,0 +1,46 @@
+{
+  "task_name": "classification",
+  "seq_len": 512,
+  "enc_in": 1,
+  "num_class": 2,
+  "pred_len": 0,
+  "patch_size": 1,
+  "patch_stride": 1,
+  "num_blocks": [
+    1,
+    1
+  ],
+  "dims": [
+    128,
+    256
+  ],
+  "large_size": [
+    51,
+    49
+  ],
+  "small_size": [
+    5,
+    5
+  ],
+  "ffn_ratio": 1,
+  "dropout": 0.3,
+  "class_dropout": 0.1,
+  "head_dropout": 0.0,
+  "use_multi_scale": false,
+  "stem_ratio": 6,
+  "downsample_ratio": 2,
+  "dw_dims": [
+    256,
+    256,
+    256,
+    256
+  ],
+  "small_kernel_merged": false,
+  "revin": 1,
+  "affine": 0,
+  "subtract_last": 0,
+  "freq": "h",
+  "individual": 0,
+  "kernel_size": 25,
+  "decomposition": 0
+}

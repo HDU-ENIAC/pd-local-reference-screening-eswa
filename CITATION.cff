@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this software release and the companion manuscript when using this work."
+type: software
+title: "Local-reference neural screening of partial-discharge candidates"
+version: "2.0"
+authors:
+  - family-names: Yan
+    given-names: Xiaochen
+  - family-names: Liu
+    given-names: Peng
+  - family-names: Choi
+    given-names: Bong Jun
+  - family-names: Wu
+    given-names: Huifeng
+  - family-names: Xu
+    given-names: Yanxin
+repository-code: "https://github.com/HDU-ENIAC/pd-local-reference-screening-eswa"
+license: MIT
+abstract: "Companion code, frozen scores and result reproduction for manuscript v185."

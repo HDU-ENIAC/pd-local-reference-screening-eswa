@@ -1,32 +1,35 @@
-# Scientific and software dependencies
+# Third-party notices
 
-The shared encoder follows the ResNet-18 stem/first-stage design (He et al.,
-CVPR 2016), adapted to preserve time positions. The temporal blocks follow the
-dilated-convolution design discussed by Bai et al. (arXiv:1803.01271). The
-conformal order-statistic threshold follows Bates et al. (Annals of Statistics,
-2023) and Angelopoulos and Bates (arXiv:2107.07511). These are scientific sources,
-not claims of ownership of the underlying ideas.
+Author-owned code and model contributions are MIT licensed. This does not
+relicense upstream components or data.
 
-The package imports PyTorch, NumPy, SciPy, pandas, and Matplotlib; their own
-licenses apply. Dependency distributions are not bundled. The compact encoder
-implementation was extracted/refactored from the project implementation; the
-residual-block structure follows torchvision's standard BasicBlock. The upstream
-torchvision BSD 3-Clause notice is retained in
-`licenses/torchvision-BSD-3-Clause.txt` for this encoder provenance. It does not
-license the entire repository or the trained weights under BSD.
-
-Frozen baseline scores correspond to these published methods as adapted in the
-paper; upstream weights and implementation files are not redistributed here:
-
-| Score name | Scientific source | Role |
+| Component | Provenance | Terms and release handling |
 | --- | --- | --- |
-| `pd_cnn` | Klein et al., Scientific Reports 15, 45079 (2025) | Adapted PD spectrogram classifier |
-| `cnn_bilstm` | de Sousa et al., IEEE Access 14, 76074-76091 (2026) | Adapted HFCT pulse detector |
-| `quant` | Dempster et al., Data Mining and Knowledge Discovery 38, 2377-2402 (2024) | General time-series classifier |
-| `moderntcn` | Luo and Wang, ICLR (2024) | General time-series classifier |
-| `mantis` | Feofanov et al., arXiv:2602.17868 (2026) | Candidate-only pretrained representation |
-| `mantis_reference_full` | Same backbone, reference-extended control defined in this study | Downstream reference-aware control, not a separate published method |
+| Shared encoder residual-block implementation | PyTorch/torchvision ResNet BasicBlock design | The retained torchvision BSD-3-Clause notice is in `licenses/` |
+| ModernTCN inference sources | https://github.com/luodhhh/ModernTCN | Three unmodified required files under `vendor/moderntcn/`; original MIT notice retained |
+| MantisV2 architecture and pretrained initialization | https://github.com/vfeofanov/mantis and https://huggingface.co/paris-noah/MantisV2 | Architecture installed separately as mantis-tsfm 1.1.0; pretrained model card specifies Apache-2.0; license text retained |
+| PD CNN pretrained initialization | https://huggingface.co/timm/resnetv2_50.a1h_in1k | Apache-2.0 in the timm model card; package installed separately; upstream license text retained |
+| QUANT | https://github.com/angus924/quant | GPL-3.0 upstream code and fitted classifier are not bundled; numerical outputs are retained for result replay |
 
-The original antenna dataset and provider repository are credited in README.md.
-Public site and measurement identifiers are retained solely to reconstruct
-experimental group membership. The dataset's raw waveforms are not bundled.
+The adapted MantisV2 and CNN checkpoints retain upstream pretrained parameters.
+Their upstream terms and notices continue to apply alongside the authors' MIT
+terms for original contributions. Adaptations include binary classification
+heads, input handling and task fine-tuning; these are not unmodified upstream
+model releases. `pd_screening_models_v2/manifest.json` distinguishes the mixed
+main-comparison Mantis model from the fixed simulated-trained downstream model.
+
+The Mantis pretrained checkpoint is `paris-noah/MantisV2`, revision
+`8f6ca35cb54ab14b120618943c6fca5ddf5a76a6`. The manuscript cites Feofanov et al.,
+Mantis: Lightweight foundation model for time series classification, ICML 2026,
+PMLR 306, https://proceedings.mlr.press/v306/feofanov26a.html.
+
+Other scientific baselines: QUANT (Dempster et al., 2024), ModernTCN (Luo and
+Wang, ICLR 2024), PD spectrogram CNN (Klein et al., 2025) and CNN-BiLSTM
+(de Sousa et al., 2026). The adapters implement the task adaptation described
+in the manuscript; no upstream dataset is claimed as author-owned software.
+
+PyTorch, NumPy, SciPy, pandas, scikit-learn, Matplotlib, timm, torchvision,
+einops and mantis-tsfm keep their respective licenses. Their installed packages
+are not bundled here. Data source and derived-content licenses are documented
+separately in the data archive: antenna CC0, cable PD CC BY 4.0, and authors'
+original data organization/documentation CC BY 4.0 within their rights.

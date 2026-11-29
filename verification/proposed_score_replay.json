@@ -1,0 +1,29 @@
+{
+  "sampled_only": true,
+  "checks": [
+    {
+      "contexts": 1,
+      "complete": false,
+      "method": "proposed",
+      "seed": 611013,
+      "device": "cpu",
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "contexts": 1,
+      "complete": false,
+      "method": "proposed",
+      "seed": 611014,
+      "device": "cpu",
+      "max_absolute_score_difference": 0.0
+    },
+    {
+      "contexts": 1,
+      "complete": false,
+      "method": "proposed",
+      "seed": 611015,
+      "device": "cpu",
+      "max_absolute_score_difference": 0.0
+    }
+  ]
+}

@@ -1,67 +1,33 @@
-# Data access and reproduction scope
+# Data and model downloads
 
-## Current status
+This release uses the two accompanying archives:
 
-This repository provides code, model states and archived result scores. Prepared
-waveforms are deposited separately on Zenodo:
-https://doi.org/10.5281/zenodo.24540220 (version 1.0).
+1. `pd_screening_data_v2.zip`, extracted as `pd_screening_data_v2/`.
+2. `pd_screening_models_v2.zip`, extracted as `pd_screening_models_v2/`.
 
-Download `pd_screening_data_v1.zip` from that record. It contains source training
-and validation inputs, main-performance and design-analysis inputs, normal
-references, separate threshold-calibration windows, split metadata and array
-documentation. Positive labels identify simulated injected PD pulses, not measured
-PD-positive events. The GitHub repository does not duplicate this data archive.
+Use the same archive version with the v185 code. The new Zenodo record/version
+has not been published by this local preparation. Add its actual DOI and links
+here at deposition; no DOI has been invented or assigned by the code package.
+The earlier version DOI https://doi.org/10.5281/zenodo.24540220 does not identify
+the new measured-PD mixed-training arrays.
 
-## Original measured backgrounds
+Data contain prepared numerical waveforms, references, calibration windows,
+exact measured/simulated training masks, the 94 selected cable PD segments,
+recording manifests and source-experiment split metadata. The measured and
+simulated evaluation directories share normal candidates, references and
+calibration arrays; only the added event component differs.
 
-The background recordings are third-party data from Klein et al. (2023):
+The code ZIP already contains the three main model checkpoints and the frozen
+scores needed for result reproduction. The separate model archive adds training
+controls, ablations and neural baselines. This keeps large model files outside
+the GitHub file-size limit and separates data licensing from software licensing.
 
-- Dataset collection: https://doi.org/10.6084/m9.figshare.c.6628553.v1
-- Data descriptor: https://doi.org/10.1038/s41597-023-02451-1
-- Provider code: https://github.com/Lukykl1/dataset_pd_vsb
-- Source waveforms (CC0 1.0): https://doi.org/10.6084/m9.figshare.22751654
-- Source metadata (CC0 1.0): https://doi.org/10.6084/m9.figshare.22746800
+Original antenna data: Klein et al., Scientific Data 10, 544 (2023),
+https://doi.org/10.1038/s41597-023-02451-1.
+Original cable PD data: Duarte et al., Mendeley Data (2025),
+https://doi.org/10.17632/3mdgxv6zt7.1.
 
-`data/main_records.csv` identifies the main-evaluation measurements. Download the
-original recordings from the provider and run `prepare_main.py` as documented in
-README.md. The measurements supply backgrounds; the normal excitation responses
-and added PD pulses are simulated. These are not measured PD-positive windows.
-
-The two source data items are CC0 1.0; that status remains unchanged in the
-prepared dataset. The dataset authors' original contributions and documentation
-are CC BY 4.0 to the extent of their applicable rights. The archive's LICENSE.txt
-and SOURCES.txt explain these scopes. The dataset licenses do not license this
-repository's code, model weights or separate third-party dependencies.
-
-## Included assets
-
-- Core preprocessing, network, calibration, training and inference code.
-- Three trained model states and three random initialization states.
-- Public measurement IDs and training/main/design context manifests.
-- Archived per-window scores and numerical reference/timing measurements for
-  the conditions retained in the current manuscript.
-- Scripts to recalculate the four main tables and plot the archived trends.
-
-The score files include both methods' results and do not select individual
-records based on favorable outcomes. The optional alternative PD pulse condition
-from the older manuscript is excluded by condition name, not by performance.
-
-## Remaining reproduction limits in this repository
-
-1. Independent raw-to-source/design input generation scripts are not bundled.
-2. The additional main-evaluation global-reference scores, conditional interval
-   replay and N=32 downstream replay from the local audit are not bundled here.
-3. Reference-replacement and time-shift results are archived measurements, not
-   complete rerunnable perturbation-inference experiments.
-4. Full baseline adaptation/training packages and upstream weights are not bundled.
-
-## Storage and review access
-
-GitHub is the code-maintenance location; Zenodo is the versioned data archive.
-The manuscript can cite both locations, with the Zenodo DOI identifying the
-prepared data version. Neither platform substitutes for the other.
-
-For double-anonymized review, prepare a separate snapshot without author or
-organization identifiers, local paths, credentials, or Git history. A private
-link alone does not anonymize landing-page metadata. The public repository and
-the Zenodo record identify their creators and are not anonymous review links.
+Processed segments, split membership and injected-window provenance are included
+in this release. These files support prepared-input training and inference;
+they are not a promise that every input can be regenerated from raw provider
+downloads by a single bundled script.

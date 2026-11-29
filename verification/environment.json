@@ -1,19 +1,17 @@
 {
-  "reference_check": {
-    "python": "3.11.7",
-    "torch": "2.3.1+cpu",
-    "numpy": "1.26.4",
-    "pandas": "2.1.4",
-    "scipy": "1.11.4",
-    "device": "cpu"
-  },
-  "full_inference": {
-    "python": "3.11.0",
-    "torch": "2.3.1",
+  "python": "3.11.0",
+  "packages": {
     "numpy": "2.3.5",
     "pandas": "2.2.2",
-    "device": "NVIDIA GeForce RTX 4070 Ti",
-    "cuda": true
+    "torch": "2.3.0+cu121",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.8.4"
   },
-  "note": "Environment snapshots, not proof that other versions reproduce identical floats."
+  "optional_baseline_audit": {
+    "timm": "1.0.20",
+    "torchvision": "0.18.1",
+    "mantis_tsfm": "1.1.0"
+  },
+  "note": "Packaging audits used CPU. Optional baseline packages were loaded from an existing compatible local runtime."
 }
